@@ -1,0 +1,12 @@
+NO,cancer_type2,cancer_type,T,N,M,number
+1,Total Cancer,Total Cancer,0.9301,0.9363,0.9808,1932
+2,Nasopharyngeal Carcinoma,NPC,0.959,0.9119,0.9898,488
+3,Lung Cancer,LC,0.9651,0.9884,0.968,344
+4,Thyroid Cancer,TC,0.9057,1,1,244
+5,Breast Cancer,BC,0.9138,0.9138,0.9914,232
+6,Colorectal Cancer,CRC,0.913,0.9261,0.9826,230
+7,Gastric Cancer,GC,0.8803,0.8732,0.9507,142
+8,Esophageal Cancer,EC,0.9348,0.913,0.9565,92
+9,Liver Cancer,LIHC,0.8082,0.8767,0.9452,73
+10,Prostate Cancer,PC,0.9348,0.9565,1,46
+11,Renal Cell Carcinoma,RCC,1,0.9512,1,41
