@@ -43,6 +43,8 @@ Because the hash key is not contained in this repository, the pseudonyms cannot 
 
 The one exception is `Fig4/Fig4-e/Fig4-Trial Enroll QC-*.xlsx`, where records are numbered sequentially (`1`, `2`, `3` …) and carry no cross-file linkage to the other datasets.
 
+In the video demonstrations (`video_demo/`), patient names, hospital record numbers and physician names were masked prior to publication.
+
 ## Platform access
 
 As MEDORA is natively integrated with internal hospital infrastructure, the live operational environment cannot be shared externally. To support peer review, a public-facing instance of the platform has been established at <https://medora.sysucc.org.cn/login?language=en>, with a static, fully anonymised version of the patient datasets imported and the clinical agents used in this study re-established within it. Reviewer accounts have already been provided in the manuscript and in the point-by-point response. Other researchers may request access from the corresponding author.
