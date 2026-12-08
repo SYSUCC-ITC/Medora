@@ -27,7 +27,7 @@ Jupyter notebooks (`Fig3-c.ipynb`, `Fig3-d-TNM-clean.ipynb`, `Fig3-g.ipynb`) fol
 
 ### Software
 
-Python 3.12.7 (Anaconda 24.9.2), R 4.5.0.
+Python 3.11, R 4.5.0.
 
 **R packages:** `readxl` 1.4.5, `dplyr` 1.2.1, `tidyr` 1.3.2, `writexl` 1.5.4, `ggplot2` 4.0.3, `scales` 1.4.0, `lme4` 2.0.1, `lmerTest` 3.2.1, `emmeans` 2.0.3, `performance` 0.16.0, `knitr` 1.51, `reshape2` 1.4.5, `pROC` 1.19.0.1, `igraph`, `ggraph`, `tidyverse`, `RColorBrewer`.
 
