@@ -45,8 +45,12 @@ The one exception is `Fig4/Fig4-e/Fig4-Trial Enroll QC-*.xlsx`, where records ar
 
 ## Platform access
 
-As MEDORA is natively integrated with internal hospital infrastructure, the live operational environment cannot be shared externally. To support peer review, a public-facing instance of the platform has been established at <https://ai-platform.yiducloud.com.cn/>, with a static, fully anonymised version of the patient datasets imported and the clinical agents used in this study re-established within it. Demonstration account credentials are available on request from the corresponding author.
+As MEDORA is natively integrated with internal hospital infrastructure, the live operational environment cannot be shared externally. To support peer review, a public-facing instance of the platform has been established at <https://medora.sysucc.org.cn/login?language=en>, with a static, fully anonymised version of the patient datasets imported and the clinical agents used in this study re-established within it. Reviewer accounts have already been provided in the manuscript and in the point-by-point response. Other researchers may request access from the corresponding author.
 
 ## Contact
 
-Corresponding author: Y.S. — <sunying@sysucc.org.cn>
+Corresponding authors:
+
+- Y. Sun — <sunying@sysucc.org.cn>
+- C. Li — <lichf@sysucc.org.cn>
+- L. Li — <linfeng.li@yidutech.com>
