@@ -2,7 +2,7 @@
 
 Code, source data and demonstration materials for the paper:
 
-> Feng C, Zhao Z, Xu J, et al. **Towards democratized clinical AI: a workflow-driven modular framework for agile multi-task agents deployment using real-time patient data.** (2026)
+> Feng C, Zhao Z, Liao L, et al. **Towards democratized clinical AI: a workflow-driven modular framework for agile multi-task agent deployment using real-time patient data.** (2026)
 
 MEDORA (**M**odular & **E**xtensible **D**ynamic **O**rchestration for **R**eal-time **A**I in medicine) is a workflow-driven framework that turns general-purpose large language models into multi-scenario clinical agents through non-invasive, real-time coupling with existing hospital infrastructure.
 
@@ -23,7 +23,7 @@ setwd("data_visualization/Fig3/Fig3-d")
 source("Fig3-d.R")
 ```
 
-Jupyter notebooks (`Fig3-c.ipynb`, `Fig3-d-TNM-clean.ipynb`, `Fig3-g.ipynb`, `Fig4-e.ipynb`) follow the same convention.
+Jupyter notebooks (`Fig3-c.ipynb`, `Fig3-d-TNM-clean.ipynb`, `Fig3-g.ipynb`) follow the same convention.
 
 ### Software
 
